@@ -46,8 +46,6 @@ A lógica de combate do Qmega é direta e reativa:
 
 ## 🖼️ Chassi e Modelagem CAD
 
-*(Substitua os caminhos abaixo pelos links/arquivos das imagens salvas no seu repositório)*
-
 | Vista em Perspectiva |
 | :---: |
 | ![Vista em Perspectiva Qmega](images/qmega_perspectiva.png) |
