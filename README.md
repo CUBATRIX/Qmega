@@ -50,7 +50,7 @@ A lógica de combate do Qmega é direta e reativa:
 
 | Vista em Perspectiva | Vista Lateral |
 | :---: | :---: |
-| ![Vista em Perspectiva Qmega](images/qmega_perspectiva.png) | ![Vista Lateral Qmega](images/qmega_lateral.png) |
+| ![Vista em Perspectiva Qmega](docs/images/qmega_perspectiva.png) | ![Vista Lateral Qmega](docs/images/qmega_lateral.png) |
 
 ---
 
@@ -60,7 +60,7 @@ De modo geral, o Qmega apresentou um **desempenho dentro do esperado**.
 
 ### Pontos de Atenção Observados:
 
-* **Autonomia em lutas acirradas:** Embora a bateria 2S tenha trazido confiabilidade energética, notou-se no TRIF que ela descarrega muito mais rápido do que competidores que utilizam sistemas 3S.
+* **Autonomia em lutas acirradas:** Embora a bateria 2S tenha trazido confiabilidade energética, notou-se no TRIF que ela descarrega muito mais rápido que competidores que utilizam sistemas 3S.
 * **Adversidades de competição:** Falta de preparo no código/hardware para lidar com iscas e bandeiras comuns em torneios mais profissionais.
 * **Sobretensão nos motores:** É necessário monitorar o desgaste dos motores, pois são nominais de 6 V operando com 7,4 V.
 * **Geometria e Lâmina:** Para parâmetros competitivos, o chassi ainda é considerado alto demais e carece de uma lâmina frontal apropriada para rampar o oponente.
@@ -74,3 +74,9 @@ De modo geral, o Qmega apresentou um **desempenho dentro do esperado**.
 * \[ \] **Mais Sensores:** Adicionar mais 2 sensores para melhorar a leitura lateral e lidar com estratégias adversárias (como bandeiras).
 * \[ \] **Refinamento de Controle:** Melhorar o algoritmo **PID** de perseguição ao oponente.
 * \[ \] **Novo Chassi:** Reduzir a altura do centro de gravidade e projetar uma lâmina eficiente.
+
+---
+
+## 👥 Autores e Créditos
+
+* **Arthur Hirury Hwang Bo** — Modelagem 3D, Mecânica e Eletrônica
