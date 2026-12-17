@@ -50,7 +50,7 @@ A lógica de combate do Qmega é direta e reativa:
 
 | Vista em Perspectiva |
 | :---: |
-| ![Vista em Perspectiva Qmega](docs/images/qmega_perspectiva.png) |
+| ![Vista em Perspectiva Qmega](images/qmega_perspectiva.png) |
 
 ---
 
