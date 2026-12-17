@@ -48,9 +48,9 @@ A lógica de combate do Qmega é direta e reativa:
 
 *(Substitua os caminhos abaixo pelos links/arquivos das imagens salvas no seu repositório)*
 
-| Vista em Perspectiva | Vista Lateral |
-| :---: | :---: |
-| ![Vista em Perspectiva Qmega](docs/images/qmega_perspectiva.png) | ![Vista Lateral Qmega](docs/images/qmega_lateral.png) |
+| Vista em Perspectiva |
+| :---: |
+| ![Vista em Perspectiva Qmega](docs/images/qmega_perspectiva.png) |
 
 ---
 
